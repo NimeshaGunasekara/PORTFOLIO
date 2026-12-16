@@ -706,6 +706,53 @@ footer {
     .section-title {
         font-size: 27px;
     }
+/* MOBILE NAVIGATION FIX */
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        padding: 14px 8px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+        flex-shrink: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px 15px;
+        overflow: visible;
+        white-space: normal;
+        scrollbar-width: none;
+    }
+
+    .nav-links li {
+        flex-shrink: 0;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+}
+
 }
 
 
