@@ -598,65 +598,108 @@ footer {
 }
 
 
-/* Responsive Design */
+
+/* RESPONSIVE DESIGN */
+
+
 @media (max-width: 900px) {
 
     .navbar {
-        padding: 20px 5%;
+        padding: 15px 4%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 22px;
+        flex-shrink: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex: 1;
+        min-width: 0;
+        justify-content: flex-end;
+        gap: 12px;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .menu-toggle {
+        display: none;
     }
 
     section {
-        padding: 70px 7%;
+        padding: 70px 5%;
     }
 
-    .projects-container {
-        grid-template-columns: repeat(2, 1fr);
+    .hero {
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 14px 12px;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    section {
+        padding: 55px 18px;
     }
 
     .hero {
         flex-direction: column-reverse;
         text-align: center;
-        padding-top: 60px;
-    }
-}
-
-@media (max-width: 700px) {
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        flex-direction: column;
-        position: absolute;
-        top: 70px;
-        left: 0;
-        width: 100%;
-        background: #111a2e;
-        padding: 25px;
-        text-align: center;
-    }
-
-    .nav-links.active {
-        display: flex;
+        padding-top: 40px;
     }
 
     .hero h1 {
-        font-size: 32px;
+        font-size: 29px;
     }
 
     .hero h2 {
-        font-size: 19px;
+        font-size: 17px;
     }
 
     .hero-image img {
-        width: 220px;
-        height: 220px;
+        width: 190px;
+        height: 190px;
     }
 
     .skills-container,
-    .projects-container {
+    .projects-container,
+    .experience-container {
         grid-template-columns: 1fr;
     }
 
@@ -664,4 +707,5 @@ footer {
         font-size: 27px;
     }
 }
+
 
