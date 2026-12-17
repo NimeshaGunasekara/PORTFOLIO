@@ -1,64 +1,77 @@
 # Nimesha Gunasekara | Personal Portfolio
 
-\<p align="center">
-&#x20; \<strong>ICT Undergraduate | Aspiring Data Analyst | Web Developer\</strong>
-\</p>
+<p align="center">
+  <strong>ICT Undergraduate | Aspiring Data Analyst | Web Developer</strong>
+</p>
 
-\<p align="center">
-&#x20; A modern, responsive, and interactive personal portfolio showcasing my skills, projects, education, and professional journey.
-\</p>
+<p align="center">
+  A modern, interactive, and responsive personal portfolio showcasing my skills, projects, education, experience, and professional journey.
+</p>
 
 ---
 
-## About Me
+## 🌐 Live Portfolio
+
+<p align="center">
+  <a href="https://nimeshagunasekara.github.io/PORTFOLIO/">
+    <strong>🚀 View My Live Portfolio</strong>
+  </a>
+</p>
+
+---
+
+## 👩‍💻 About Me
 
 Hello! I'm **Nimesha Gunasekara**, an ICT undergraduate at the **University of Vavuniya**, pursuing a BICT (Honours) degree in Information and Communication Systems Technology.
 
-I am passionate about programming, software development, data analytics, and UI/UX design. I enjoy building practical applications, exploring new technologies, and improving my technical and problem-solving skills through hands-on projects.
+I am passionate about programming, software development, data analytics, and UI/UX design. I enjoy developing practical applications, exploring new technologies, and improving my technical and problem-solving skills through hands-on projects.
 
-This portfolio represents my academic journey, technical capabilities, and projects.
-
----
-
-## Live Portfolio
-
-🌐 **Visit My Portfolio:** [View Portfolio](https://nimeshagunasekara.github.io/Personal-Portfolio/)
+This portfolio represents my academic journey, technical capabilities, projects, and professional growth.
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- **HTML5** – Website structure
-- **CSS3** – Styling, animations, and responsive layouts
-- **JavaScript** – Interactive functionality and dynamic elements
-- **Lucide Icons** – Interface icons
-- **Canvas API** – Interactive animated backgrounds
-- **Git & GitHub** – Version control and project hosting
-- **GitHub Pages** – Website deployment
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling, animations, and responsive design |
+| JavaScript | Interactive functionality |
+| Git | Version control |
+| GitHub | Source code management |
+| GitHub Pages | Website deployment |
+
+**Additional Tools & Technologies:**
+- LocalStorage
+- Canvas API
+- Lucide Icons
+- Visual Studio Code
 
 ---
 
-## Features
+## ✨ Portfolio Features
 
-- Modern and professional dark-themed design
-- Fully responsive layout for desktop, tablet, and mobile devices
+- Modern and professional dark-themed interface
+- Fully responsive design
 - Interactive navigation bar
-- Animated hero section and background effects
-- Interactive code terminal and architecture showcase
+- Animated hero section
+- Interactive data analytics workflow showcase
+- Web application systems showcase
+- Core technical stack presentation
 - About Me section
-- Technical Skills and Soft Skills sections
-- Project showcase with category filters
+- Technical Skills and Soft Skills
+- Project showcase
+- Project category filtering
 - Experience and Education timeline
 - Curriculum Vitae (CV) section
-- Contact section with email, LinkedIn, and GitHub links
-- Scroll progress indicator
-- Active navigation highlighting
+- Contact section
 - Smooth scrolling and scroll reveal animations
-- Interactive UI elements
+- Interactive background effects
+- Responsive mobile navigation
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 1. TaskMate – Smart Task Management System
 
@@ -67,57 +80,62 @@ A responsive task management web application designed to organize daily activiti
 **Technologies:** HTML, CSS, JavaScript
 
 **Key Features:**
-
-- Add, edit, delete, and complete tasks
+- Add, edit, and delete tasks
+- Mark tasks as completed
+- Search and filter tasks
 - Task categories and priorities
-- Search and filter functionality
 - Progress tracking
 - Dark and light mode
-- Local storage support
+- LocalStorage support
+- Confetti celebration animation
 - Responsive user interface
+
+🔗 [Live Demo](https://nimeshagunasekara.github.io/TaskMate-Smart-Task-Manager/)
 
 🔗 [GitHub Repository](https://github.com/NimeshaGunasekara/TaskMate-Smart-Task-Manager)
 
 ### 2. ExpenseAnalyzer – Personal Expense Data Analyzer
 
-A Python-based expense management and data analysis application that helps users record, manage, and analyze personal expenses.
+A Python-based application designed to manage personal expenses and perform basic financial data analysis.
 
 **Technologies:** Python, CSV
 
 **Key Features:**
-
-- Add, view, update, delete, and search expenses
+- Add and manage expenses
+- View expense records
+- Search expense details
 - Calculate total and average expenses
-- Identify highest and lowest expenses
 - Category-wise expense analysis
 - Monthly expense analysis
-- CSV data storage
+- Identify highest and lowest expenses
+- CSV file handling
 
 🔗 [GitHub Repository](https://github.com/NimeshaGunasekara/ExpenseAnalyzer)
 
 ### 3. FindIt – Smart Institutional Lost & Found System
 
-A web-based Lost and Found Management System designed for universities, schools, and institutions to report and recover lost belongings.
+A web-based Lost and Found Management System designed for universities, schools, and institutions.
 
-**Technologies:** HTML, CSS, JavaScript, LocalStorage
+**Technologies:** HTML, CSS, JavaScript
 
 **Key Features:**
-
 - User registration and login
+- Report lost and found items
 - Image uploads
 - User and admin dashboards
 - Search and filter functionality
-- Approve and reject reported items
+- Admin item management
 - Claim management
+
+🔗 [Live Demo](https://nimeshagunasekara.github.io/FindIt-Lost-and-Found-System/)
 
 🔗 [GitHub Repository](https://github.com/NimeshaGunasekara/FindIt-Lost-and-Found-System)
 
 ---
 
-## Skills & Expertise
+## 💡 Skills & Expertise
 
-**Programming & Web Development**
-
+### Programming & Web Development
 - HTML5
 - CSS3
 - JavaScript
@@ -126,23 +144,13 @@ A web-based Lost and Found Management System designed for universities, schools,
 - C#
 - C++
 
-**Data & Design**
-
+### Data & UI/UX Design
 - Data Analysis
 - CSV Data Handling
 - UI/UX Design
 - Responsive Web Design
 
-**Tools & Platforms**
-
-- Git
-- GitHub
-- VS Code
-- GitHub Pages
-- LocalStorage
-
-**Soft Skills**
-
+### Soft Skills
 - Teamwork
 - Communication
 - Problem Solving
@@ -152,9 +160,16 @@ A web-based Lost and Found Management System designed for universities, schools,
 - Adaptability
 - Critical Thinking
 
+### Workflow & Platforms
+- Git
+- GitHub
+- Visual Studio Code
+- GitHub Pages
+- LocalStorage
+
 ---
 
-## Education
+## 🎓 Education
 
 **Bachelor of Information and Communication Technology (Honours)**
 
@@ -162,9 +177,13 @@ University of Vavuniya, Sri Lanka
 
 Specialization: Information and Communication Systems Technology.
 
+**Other Qualifications:**
+- G.C.E. Advanced Level (A/L)
+- G.C.E. Ordinary Level (O/L)
+
 ---
 
-## Experience & Activities
+## 💼 Experience & Activities
 
 - Banking Trainee – Regional Development Bank (RDB)
 - University Workshops and Seminars
@@ -173,25 +192,32 @@ Specialization: Information and Communication Systems Technology.
 
 ---
 
-## Contact Me
+## 📄 Curriculum Vitae
 
-I'm open to internship opportunities, collaborative projects, and professional connections.
-
-- **Email:** [nimeshagunasekara339@gmail.com](mailto\:nimeshagunasekara339@gmail.com)
-- **LinkedIn:** [Nimesha Gunasekara](https://www.linkedin.com/in/nimesha-gunasekara-a89b28389/)
-- **GitHub:** [NimeshaGunasekara](https://github.com/NimeshaGunasekara)
+My portfolio includes a dedicated CV section where visitors can explore my educational background, skills, qualifications, and professional information.
 
 ---
 
-## Project Structure
+## 📬 Contact Me
+
+I'm interested in internship opportunities, collaborative projects, and connecting with professionals in the ICT and technology fields.
+
+- **Email:** nimeshagunasekara339@gmail.com
+- **LinkedIn:** [Nimesha Gunasekara](https://www.linkedin.com/in/nimesha-gunasekara-a89b28389/)
+- **GitHub:** [Nimesha Gunasekara](https://github.com/NimeshaGunasekara)
+
+---
+
+## 📁 Project Structure
 
 ```text
-Personal-Portfolio/
+PORTFOLIO/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 ├── profile.jpeg
+│
 ├── assets/
 │   └── Nimesha-CV.pdf
 │
@@ -200,28 +226,38 @@ Personal-Portfolio/
 
 ---
 
-## Run Locally
+## ⚙️ Run Locally
 
-1. Clone this repository:
-
-```bash
-git clone https://github.com/NimeshaGunasekara/Personal-Portfolio.git
-```
-
-2. Open the project folder:
+**1. Clone the repository**
 
 ```bash
-cd Personal-Portfolio
+git clone https://github.com/NimeshaGunasekara/PORTFOLIO.git
 ```
 
-3. Open `index.html` in your browser or use the VS Code Live Server extension.
+**2. Navigate to the project folder**
+
+```bash
+cd PORTFOLIO
+```
+
+**3. Open the project**
+
+Open `index.html` in your browser or use the Live Server extension in Visual Studio Code.
 
 ---
 
-## Deployment
+## 🌍 Deployment
 
 This portfolio is deployed using **GitHub Pages**.
 
+🔗 **Live Website:** https://nimeshagunasekara.github.io/PORTFOLIO/
+
 ---
 
-\<p align="center">   \<strong>Designed & Developed by Nimesha Gunasekara\</strong>   \<br>   © 2026 All Rights Reserved. \</p>
+<p align="center">
+  <strong>Designed & Developed by Nimesha Gunasekara</strong>
+  <br>
+  ICT Undergraduate | Aspiring Data Analyst
+  <br><br>
+  © 2026 Nimesha Gunasekara. All Rights Reserved.
+</p>
