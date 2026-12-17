@@ -3036,6 +3036,36 @@ img {
     .project-body {
         padding: 16px;
     }
+/* =========================================
+   MOBILE ONLY - STOP HOME ANIMATIONS
+   Desktop animations remain unchanged
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    #home,
+    #home *,
+    #home *::before,
+    #home *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    #home .code-window,
+    #home .hero-visual,
+    #home .diagram-container {
+        transform: none !important;
+    }
+
+    #home .dg-node,
+    #home .conn-active,
+    #home .pulse-dot::after,
+    #home .marquee-track {
+        animation: none !important;
+    }
+
+}
 }
 
 }
