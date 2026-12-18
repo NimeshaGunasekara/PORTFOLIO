@@ -2441,11 +2441,9 @@ img {
         opacity: 1 !important;
         transform: none !important;
     }
+}
 
-/* ====================================================================
-   Mobile-only keyframes 
-   ====================================================================
-   */
+/* Mobile-only keyframes */
 @keyframes flowDown {
     0% {
         top: 14px;
